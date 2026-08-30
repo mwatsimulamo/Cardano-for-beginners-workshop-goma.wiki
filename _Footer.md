@@ -40,7 +40,4 @@ Host and lead organizer of the **Cardano for Beginners Workshop — ISDR-GL, Gom
 </tr>
 </table>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Powered_by-Cardano-0033AD?style=for-the-badge" alt="Powered by Cardano"/>
-<img src="https://img.shields.io/badge/Goma-DRep_Community-16A34A?style=for-the-badge" alt="Goma DRep Community"/>
-</p>
+<p align="center"><em>Supported by <strong>Bernard Sibanda</strong>, Founder of WIMS Cardano and Coxygen Global, and Cardano Ambassador.</em></p>

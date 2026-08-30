@@ -1,3 +1,4 @@
+# Cardano for Beginners Workshop — ISDR-GL Goma, DR Congo
 
 <div style="border:4px solid #0033AD;border-radius:12px;overflow:hidden;margin-bottom:12px;">
 
@@ -10,10 +11,8 @@
 <p align="center"><strong>Hosted by <a href="https://mwatsimuamo.vercel.app/">Olivier Mwatsimulamo</a></strong>, with local support from <strong>Martin Musagara</strong> (speaker), <strong>Boaz B.</strong> (moderator) and <strong>O. Rishimatabaro</strong> (logistics &amp; operations).</p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/Cardano-Workshop-0033AD?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJMMTMuMDkgOC4yNkwyMCA5bC01LjQ2IDQuNzRMMTMuNjQgMjAgMTIgMTUuNzcgMTAuMzYgMjAgOS40NiAxMy43NCA0IDlsNi45MS0uNzR6Ii8+PC9zdmc+" alt="Cardano Workshop"/>
-<img src="https://img.shields.io/badge/Date-August_29,_2026-0052FF?style=for-the-badge" alt="Date"/>
-<img src="https://img.shields.io/badge/Location-Goma,_DR_Congo-2563EB?style=for-the-badge" alt="Location"/>
-<img src="https://img.shields.io/badge/Format-In--Person_+_Livestream-0891B2?style=for-the-badge" alt="Format"/>
+<img src="https://img.shields.io/badge/Cardano_for_Beginners_Workshop-—_ISDR--GL,_Goma-0033AD?style=for-the-badge" alt="Cardano for Beginners Workshop — ISDR-GL, Goma"/>
+<img src="https://img.shields.io/badge/August_29,_2026-0052FF?style=for-the-badge" alt="August 29, 2026"/>
 </p>
 
 <table width="100%">
@@ -49,9 +48,9 @@
 
 ---
 
-## How to Read This Report
+## Report Purpose
 
-<p align="justify">This document is written for <strong>any reader</strong> — programme sponsors, community members, educators, auditors or curious newcomers — who wants to understand what the workshop delivered, how success was measured, and where to verify each result independently. It is structured as a transparent impact report: context first, then methodology, then measurable outcomes, then publicly accessible proof.</p>
+<p align="justify">This report is submitted to <strong>Bernard Sibanda</strong>, Founder of WIMS Cardano and Coxygen Global and Cardano Ambassador, as part of the <a href="https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future">Coxygen Global Students &amp; Partners Cardano Onboarding Programme</a>. It documents the delivery, outcomes and supporting evidence of the <strong>Cardano for Beginners Workshop</strong> held at ISDR-GL, Goma, DR Congo on August 29, 2026. The structure follows a standard impact report format: context, methodology, measurable outcomes, and verifiable evidence.</p>
 
 <table width="100%">
 <tr>
@@ -129,7 +128,7 @@
 - Encourage self-discovery and skills development using Cardano technologies.
 - Promote Cardano partnerships, collaboration and networking.
 
-<p align="justify">The Goma workshop contributed to these broader objectives through beginner onboarding, practical wallet usage, documented on-chain activities and continued community engagement. Rather than operating in isolation, it added a measurable, evidence-backed local contribution to a coordinated regional initiative.</p>
+<p align="justify">The workshop contributed to these broader objectives through beginner onboarding, practical wallet usage, documented on-chain activities and continued community engagement. Rather than operating in isolation, it added a measurable, evidence-backed local contribution to a coordinated regional initiative.</p>
 
 ---
 
@@ -233,7 +232,7 @@ Participants were introduced to:
 
 <p align="justify"><a href="https://www.lace.io/">Lace Wallet</a> was used for wallet creation and practical activities. Participants became familiar with wallet addresses, recovery/seed phrases, spending passwords, transactions, TX Hashes, Stake Keys and staking/delegation. Activities were primarily conducted on <strong>Cardano Preprod</strong>, providing a safe environment in which participants could practice without risking real ADA. Test ADA obtained through the <a href="https://docs.cardano.org/cardano-testnets/tools/faucet/">Cardano Testnet Faucet</a> was used for the practical exercises.</p>
 
-<p align="justify">Participants were then introduced to <a href="https://preprod.cexplorer.io/">Cexplorer Preprod</a> to inspect their transactions and staking/delegation activities on-chain — a skill transferable to Mainnet explorers such as CardanoScan, which any reader can use to independently verify the reward transactions documented later in this report.</p>
+<p align="justify">Participants were then introduced to <a href="https://preprod.cexplorer.io/">Cexplorer Preprod</a> to inspect their transactions and staking/delegation activities on-chain — a skill transferable to Mainnet explorers such as CardanoScan, which can be used to independently verify the reward transactions documented later in this report.</p>
 
 <p align="justify">The practical learning flow was:</p>
 
@@ -292,7 +291,7 @@ Participants were introduced to:
 
 <p align="justify">Following the practical activities and Kahoot assessment, <strong>3 selected participants received ADA rewards on Cardano Mainnet</strong>, extending their experience from Testnet practice to interaction with real ADA. This step demonstrated that skills learned on Preprod translate directly to Mainnet wallet operations — a meaningful milestone for beginners who had never used Cardano before the workshop.</p>
 
-<p align="justify">The reward transactions can be independently inspected on CardanoScan by any reader:</p>
+<p align="justify">The reward transactions can be independently inspected on CardanoScan:</p>
 
 <div style="background-color:#ECFDF5;border:1px solid #6EE7B7;border-radius:10px;padding:14px 18px;margin:8px 0;">
 
@@ -306,11 +305,11 @@ Participants were introduced to:
 
 ## Contribution to Programme Targets
 
-<p align="justify">The workshop provides a documented local contribution to the objectives of the wider <a href="https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future">Coxygen Global Students &amp; Partners Cardano Onboarding Programme</a>. The following sections explain how Goma's results map to two of the programme's headline targets.</p>
+<p align="justify">The workshop provides a documented local contribution to the objectives of the wider <a href="https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future">Coxygen Global Students &amp; Partners Cardano Onboarding Programme</a>. The following sections explain how the workshop's results map to two of the programme's headline targets.</p>
 
 ### On-chain Activity & Transaction Target
 
-<p align="justify">The programme aims to generate more than <strong>4,500 Cardano transactions</strong> across its activities. The Goma workshop contributed through:</p>
+<p align="justify">The programme aims to generate more than <strong>4,500 Cardano transactions</strong> across its activities. The workshop contributed through:</p>
 
 - **13 documented Preprod transactions** submitted by participants.
 - Participant **sending and receiving of Test ADA**, together with staking/delegation activities.
@@ -377,7 +376,7 @@ Participants were introduced to:
 </tr>
 </table>
 
-<p align="justify">These participant-generated posts provide supplementary public evidence of engagement beyond organizer-produced reporting. Any reader can open the linked posts directly and assess the authenticity and content of each message independently.</p>
+<p align="justify">These participant-generated posts provide supplementary public evidence of engagement beyond organizer-produced reporting. The linked posts are publicly accessible on X.</p>
 
 ---
 
@@ -408,7 +407,7 @@ Participants were introduced to:
 </tr>
 </table>
 
-<p align="justify" style="margin:16px 0 0 0;opacity:0.95;font-size:14px;">Overall, the workshop contributed to the wider onboarding programme while supporting <strong>Cardano Vision 2030's direction toward practical participation, community growth and localized adoption</strong>. The evidence trail — from pre-event announcement to post-event participant posts — makes this contribution transparent and auditable for any stakeholder who reads this report.</p>
+<p align="justify" style="margin:16px 0 0 0;opacity:0.95;font-size:14px;">Overall, the workshop contributed to the wider onboarding programme while supporting <strong>Cardano Vision 2030's direction toward practical participation, community growth and localized adoption</strong>. The evidence trail — from pre-event announcement to post-event participant posts — supports transparent programme reporting.</p>
 
 </div>
 
@@ -416,31 +415,31 @@ Participants were introduced to:
 
 ## Evidence & Resources
 
-<p align="justify">The table below consolidates every piece of evidence referenced in this report. Each link is publicly accessible unless noted otherwise, allowing any reader to verify claims independently.</p>
+<p align="justify">The table below consolidates every piece of evidence referenced in this report. Each link is publicly accessible unless noted otherwise, supporting independent verification of the results presented below.</p>
 
 <table width="100%">
 <thead>
 <tr>
-<th align="left" style="background-color:#1E293B;color:#ffffff;padding:12px 16px;border-radius:8px 0 0 0;">Evidence</th>
-<th align="left" style="background-color:#1E293B;color:#ffffff;padding:12px 16px;border-radius:0 8px 0 0;">Resource</th>
+<th align="left" style="background-color:#0033AD;color:#ffffff;padding:12px 16px;border-radius:8px 0 0 0;">Evidence</th>
+<th align="left" style="background-color:#0033AD;color:#ffffff;padding:12px 16px;border-radius:0 8px 0 0;">Resource</th>
 </tr>
 </thead>
 <tbody>
-<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#0033AD;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Event information &amp; registration</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://luma.com/srjjsgol">Luma Event Page</a></td></tr>
-<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#0052FF;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Pre-event communication</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://x.com/OlivierMWATSIM1/status/2092635648024805416?s=20">Event Announcement on X</a></td></tr>
-<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#2563EB;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Workshop delivery plan</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://docs.google.com/spreadsheets/d/1c2qqreUfy2mB0Dp0JuwGHeI0zdMERpX3BogDz1M6pRM/edit?ouid=100430803071555881064&usp=sheets_home&ths=true">Detailed Workshop Agenda</a></td></tr>
-<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#0891B2;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Training material</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://www.canva.com/design/DAHSQ4jH7rs/R_QuYicR85YlCvRFka5XxA/edit">Workshop Presentation Slides</a></td></tr>
-<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#64748B;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Attendance evidence</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;">18 signatures from 22 listed names — original record retained privately</td></tr>
-<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#059669;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>On-chain data collection</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://docs.google.com/forms/d/e/1FAIpQLSc-5tZbZTIrxSa_AzXgtGXCL-MM-L0EXv9rEvxUm5SfbL4WPg/viewform?usp=header">Workshop On-chain Activity Submission Form</a></td></tr>
-<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#059669;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>On-chain results</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://docs.google.com/spreadsheets/d/1zmVLi1UEUFkau1H2do2e-cCkT4Xse7A2QB5NfIIRdn4/edit?gid=2059596548#gid=2059596548">Workshop On-chain Activity Report Sheet</a></td></tr>
-<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#D97706;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Knowledge assessment</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://docs.google.com/spreadsheets/d/14gC3mHGUClowUHvHRWxToaMmojom17Gi8H6tkKniuv8/edit?gid=993489200#gid=993489200">Kahoot Results Sheet</a></td></tr>
-<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#0033AD;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Mainnet evidence</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;">3 CardanoScan reward transactions documented above</td></tr>
-<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#1DA1F2;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Workshop livestream</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://x.com/OlivierMWATSIM1/status/2093645602655482095?s=20">X Livestream / Recording</a></td></tr>
-<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#7C3AED;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Speaker post-event evidence</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://x.com/martin_musagara/status/2093994708129190385?s=20">Post-event Update on X</a></td></tr>
-<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#DB2777;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Participant-generated evidence</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://x.com/Ben_Huruma/status/2094125430395609182?s=20">Ben Huruma</a> · <a href="https://x.com/HMatita/status/2094090953304760437?s=20">H. Matita</a> · <a href="https://x.com/DavidKihuo66913/status/2094167703749558775?s=20">U. Kihuo David</a></td></tr>
-<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#EA580C;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Workshop photos</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://photos.app.goo.gl/xP7xkSfrJ8RVM2WN6">Workshop Photo Album</a></td></tr>
-<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><span style="background:#16A34A;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Community follow-up</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://chat.whatsapp.com/BqgI2xN2EDNI34a06TsNTZ">Goma Cardano Community</a></td></tr>
-<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;"><span style="background:#0033AD;color:#fff;padding:2px 8px;border-radius:4px;font-size:11px;"></span> <strong>Programme reference</strong></td><td style="padding:10px 16px;"><a href="https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future">Coxygen Global Students &amp; Partners Cardano Onboarding Programme</a></td></tr>
+<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Event information &amp; registration</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://luma.com/srjjsgol">Luma Event Page</a></td></tr>
+<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Pre-event communication</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://x.com/OlivierMWATSIM1/status/2092635648024805416?s=20">Event Announcement on X</a></td></tr>
+<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Workshop delivery plan</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://docs.google.com/spreadsheets/d/1c2qqreUfy2mB0Dp0JuwGHeI0zdMERpX3BogDz1M6pRM/edit?ouid=100430803071555881064&usp=sheets_home&ths=true">Detailed Workshop Agenda</a></td></tr>
+<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Training material</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://www.canva.com/design/DAHSQ4jH7rs/R_QuYicR85YlCvRFka5XxA/edit">Workshop Presentation Slides</a></td></tr>
+<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Attendance evidence</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;">18 signatures from 22 listed names — original record retained privately</td></tr>
+<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>On-chain data collection</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://docs.google.com/forms/d/e/1FAIpQLSc-5tZbZTIrxSa_AzXgtGXCL-MM-L0EXv9rEvxUm5SfbL4WPg/viewform?usp=header">Workshop On-chain Activity Submission Form</a></td></tr>
+<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>On-chain results</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://docs.google.com/spreadsheets/d/1zmVLi1UEUFkau1H2do2e-cCkT4Xse7A2QB5NfIIRdn4/edit?gid=2059596548#gid=2059596548">Workshop On-chain Activity Report Sheet</a></td></tr>
+<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Knowledge assessment</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://docs.google.com/spreadsheets/d/14gC3mHGUClowUHvHRWxToaMmojom17Gi8H6tkKniuv8/edit?gid=993489200#gid=993489200">Kahoot Results Sheet</a></td></tr>
+<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Mainnet evidence</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;">3 CardanoScan reward transactions documented above</td></tr>
+<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Workshop livestream</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://x.com/OlivierMWATSIM1/status/2093645602655482095?s=20">X Livestream / Recording</a></td></tr>
+<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Speaker post-event evidence</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://x.com/martin_musagara/status/2093994708129190385?s=20">Post-event Update on X</a></td></tr>
+<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Participant-generated evidence</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://x.com/Ben_Huruma/status/2094125430395609182?s=20">Ben Huruma</a> · <a href="https://x.com/HMatita/status/2094090953304760437?s=20">H. Matita</a> · <a href="https://x.com/DavidKihuo66913/status/2094167703749558775?s=20">U. Kihuo David</a></td></tr>
+<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Workshop photos</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://photos.app.goo.gl/xP7xkSfrJ8RVM2WN6">Workshop Photo Album</a></td></tr>
+<tr style="background-color:#FFFFFF;"><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><strong>Community follow-up</strong></td><td style="padding:10px 16px;border-bottom:1px solid #E2E8F0;"><a href="https://chat.whatsapp.com/BqgI2xN2EDNI34a06TsNTZ">Goma Cardano Community</a></td></tr>
+<tr style="background-color:#F8FAFC;"><td style="padding:10px 16px;"><strong>Programme reference</strong></td><td style="padding:10px 16px;"><a href="https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future">Coxygen Global Students &amp; Partners Cardano Onboarding Programme</a></td></tr>
 </tbody>
 </table>
 
@@ -474,7 +473,4 @@ Participants were introduced to:
 
 <p align="center"><em>Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.</em></p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Powered_by-Cardano-0033AD?style=for-the-badge" alt="Powered by Cardano"/>
-<img src="https://img.shields.io/badge/Goma-DRep_Community-16A34A?style=for-the-badge" alt="Goma DRep Community"/>
-</p>
+<p align="center"><em>Supported by <strong>Bernard Sibanda</strong>, Founder of WIMS Cardano and Coxygen Global, and Cardano Ambassador.</em></p>
