@@ -20,7 +20,7 @@
 
 The **Cardano for Beginners Workshop** was an introductory and hands-on training session held at **ISDR-GL in Goma, DR Congo**, combining foundational blockchain education with practical Cardano experience.
 
-The workshop followed a progressive approach: participants first explored blockchain and Cardano fundamentals, then moved into practical wallet usage, Testnet transactions, staking/delegation, and independent verification of their activities on-chain.
+The workshop followed a progressive approach: participants first explored blockchain and Cardano fundamentals, then moved into practical wallet usage, Testnet transactions, staking/delegation, and on-chain verification of their activities.
 
 To extend access beyond the physical venue, the workshop was also **livestreamed on X**, allowing people who could not attend in person to follow the session remotely.
 
@@ -52,7 +52,7 @@ Among the programme's defined objectives are:
 - Encourage self-discovery and skills development using Cardano technologies.
 - Promote Cardano partnerships, collaboration and networking.
 
-This report documents the Goma workshop's contribution to these broader programme objectives through attendance, practical wallet usage, documented on-chain activities, and learning evidence.
+This report documents the Goma workshop's contribution to these broader programme objectives through confirmed attendance, practical wallet usage, documented on-chain activities, learning evidence and continued community engagement.
 
 ---
 
@@ -128,8 +128,6 @@ Cardano educational resources and learning opportunities were also shared to hel
 
 ### Workshop Materials
 
-The detailed delivery materials are publicly available for further consultation:
-
 - **[Detailed Workshop Agenda](https://docs.google.com/spreadsheets/d/1c2qqreUfy2mB0Dp0JuwGHeI0zdMERpX3BogDz1M6pRM/edit?ouid=100430803071555881064&usp=sheets_home&ths=true)**
 - **[Workshop Presentation Slides](https://www.canva.com/design/DAHSQ4jH7rs/R_QuYicR85YlCvRFka5XxA/edit)**
 
@@ -141,19 +139,17 @@ The workshop recorded **18 confirmed in-person participants** at ISDR-GL, Goma.
 
 Attendance was documented using an on-site attendance sheet containing **22 listed names, of whom 18 confirmed their attendance by signing the sheet**.
 
-The original attendance sheet contains participants' names, email addresses and signatures. To protect personal information, it is retained as supporting administrative evidence and is **not publicly displayed in this report**.
+The original attendance sheet contains participants' names, email addresses and signatures. To protect participants' personal information, the document is retained as supporting administrative evidence and is **not publicly displayed in this report**.
 
 Of the 18 confirmed participants, **14 submitted their practical on-chain activity records** following the exercises.
-
-This distinction is important:
 
 | Participation Stage | Result |
 | --- | ---: |
 | Names recorded on attendance sheet | 22 |
 | **Confirmed attendance by signature** | **18** |
-| Practical on-chain activity submissions | 14 |
+| Practical on-chain activity submissions | **14** |
 
-The on-chain results below therefore represent the **14 submitted practical activity records**, rather than the total workshop attendance.
+The on-chain results presented below therefore represent the **14 submitted practical activity records**, rather than the total workshop attendance.
 
 ---
 
@@ -175,7 +171,7 @@ The objective was not simply to create a wallet, but to help participants unders
 
 The practical activities were primarily conducted on **Cardano Preprod**.
 
-Using a Testnet environment allowed participants to practice transactions and staking/delegation without risking real ADA, while becoming familiar with processes that are relevant when interacting with Cardano.
+Using a Testnet environment allowed participants to practice transactions and staking/delegation without risking real ADA, while becoming familiar with processes relevant to interacting with Cardano.
 
 #### Cardano Testnet Faucet
 
@@ -187,15 +183,35 @@ Participants used Test ADA to practice receiving and sending assets and to conti
 
 **[Cexplorer Preprod](https://preprod.cexplorer.io/)** was used to introduce participants to independent blockchain verification.
 
-Rather than stopping after submitting a transaction, participants learned how to identify a **TX Hash**, search for it on an explorer, and inspect the resulting on-chain information.
+Rather than stopping after submitting a transaction, participants learned how to identify a **TX Hash**, search for it on a blockchain explorer, and inspect the resulting on-chain information.
 
 Stake Keys were similarly introduced as part of the staking/delegation exercise.
 
 ---
 
-### Measured Results
+### On-chain Data Collection
 
-The submitted practical activity records produced the following documented results:
+Following the practical session, participants were asked to document their activities through the **[Workshop On-chain Activity Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSc-5tZbZTIrxSa_AzXgtGXCL-MM-L0EXv9rEvxUm5SfbL4WPg/viewform?usp=header)**.
+
+The form was used to collect practical activity information reported by participants, including:
+
+- Wallet creation/configuration.
+- Test ADA acquisition.
+- Testnet transaction completion.
+- Public wallet addresses.
+- Transaction Hashes.
+- Transaction verification.
+- Staking/delegation activity.
+- Stake Keys.
+- Staking/delegation verification.
+
+A total of **14 participants submitted their practical activity records** through this process.
+
+The collected responses and submitted public on-chain information are available in the **[Workshop On-chain Activity Report Sheet](https://docs.google.com/spreadsheets/d/1zmVLi1UEUFkau1H2do2e-cCkT4Xse7A2QB5NfIIRdn4/edit?gid=2059596548#gid=2059596548)**.
+
+---
+
+### Measured Results
 
 | Indicator | Result |
 | --- | ---: |
@@ -210,9 +226,7 @@ The submitted practical activity records produced the following documented resul
 | Participants who completed staking/delegation and reported verifying it on-chain | **8** |
 | Participants who received ADA rewards on Mainnet | **3** |
 
-The underlying activity records, including submitted public wallet addresses, transaction hashes and Stake Keys, are available in the **[Workshop On-chain Activity Report Sheet](https://docs.google.com/spreadsheets/d/1zmVLi1UEUFkau1H2do2e-cCkT4Xse7A2QB5NfIIRdn4/edit?gid=2059596548#gid=2059596548)**.
-
-> **Reporting note:** Transaction and staking verification figures are reported according to the activity records submitted by participants. The report therefore distinguishes between activities completed, activities reported as verified, and independently linkable Mainnet evidence.
+> **Reporting note:** The results above are based on participant submissions collected through the workshop activity form. Where applicable, this report distinguishes between activities reported as completed, activities reported as verified, and independently accessible Mainnet transaction evidence.
 
 ---
 
@@ -244,9 +258,9 @@ The Goma workshop contributed practical activity toward this broader target.
 
 **13 participants each completed at least one documented transaction on Cardano Preprod**, producing at least **13 individually documented Preprod transactions** during the workshop exercises.
 
-These transactions were completed as part of the learning process rather than being presented only as trainer demonstrations.
+These transactions were completed by participants as part of the learning process rather than being presented only as trainer demonstrations.
 
-Participants additionally practiced staking/delegation, extending their on-chain experience beyond basic transfers.
+Participants additionally practiced staking/delegation, extending their practical on-chain experience beyond basic transfers.
 
 > **Scope note:** The 4,500+ figure is a programme-wide target. The figures reported here represent only the documented contribution of the Goma workshop. The 13 transactions reported above were conducted on **Cardano Preprod**.
 
@@ -288,49 +302,106 @@ The framework identifies transaction activity and active users among Cardano's b
 At the workshop level, this translated into:
 
 - Introducing new participants to Cardano.
-- Building practical wallet skills.
+- Building practical Cardano wallet skills.
 - Providing hands-on experience with Cardano tooling.
 - Generating documented Preprod activity.
 - Introducing staking/delegation.
 - Teaching participants how to independently inspect blockchain activity.
 - Creating a pathway from Testnet learning toward continued Cardano participation.
 
-The workshop should therefore be understood as a **local educational contribution to these broader ecosystem adoption goals**, rather than as a direct claim against ecosystem-wide Mainnet KPIs.
+The workshop should therefore be understood as a **local educational contribution to broader ecosystem adoption goals**, rather than as a direct claim against ecosystem-wide Mainnet KPIs.
 
 ---
 
-## Online Access & Event Visibility
+## Community Continuity
 
-Although the workshop was primarily an in-person event, an additional **livestreaming approach on X** was adopted to make the session accessible to people who could not physically attend in Goma.
+The workshop was designed as an entry point to continued Cardano learning rather than as an isolated activity.
 
-The livestream ran alongside the physical workshop, extending the reach of the educational content beyond the venue.
+Following the session, participants were welcomed into the **[Goma Cardano Community WhatsApp Group](https://chat.whatsapp.com/BqgI2xN2EDNI34a06TsNTZ)**.
 
-**[Watch the Workshop Livestream / Recording on X](https://x.com/OlivierMWATSIM1/status/2093645602655482095?s=20)**
+The community provides participants with a local channel to:
+
+- Continue asking questions after the workshop.
+- Access Cardano learning resources.
+- Follow local Cardano activities and opportunities.
+- Interact with other Cardano community members.
+- Remain connected to future educational and ecosystem activities.
+
+This follow-up pathway helps extend the workshop beyond one-time onboarding and supports continued learning and community participation.
+
+---
+
+## Event Communication & Online Access
+
+### Pre-event Communication
+
+The workshop was publicly announced ahead of its delivery through the event registration page and social media communication, providing prospective participants with information about the session before August 29, 2026.
+
+- **[Pre-event Announcement on X](https://x.com/OlivierMWATSIM1/status/2092635648024805416?s=20)**
+- **[Luma Event Page](https://luma.com/srjjsgol)**
+
+### Livestream Access
+
+In addition to the physical workshop, a livestream on X was used to extend access to people who could not attend the session in Goma.
+
+**[Workshop Livestream / Recording on X](https://x.com/OlivierMWATSIM1/status/2093645602655482095?s=20)**
 
 ![Cardano for Beginners Workshop livestream on X](PATH_TO_X_LIVESTREAM_SCREENSHOT)
 
 *The workshop was livestreamed on X to extend access beyond the physical venue.*
 
-No online attendance figure is included in this report because the primary participation metric is based on confirmed physical attendance.
+No online attendance figure is included in this report, as the primary participation metric is based on confirmed physical attendance.
+
+---
+
+## Post-event Public Evidence
+
+In addition to the formal workshop records, public posts shared after the event provide supplementary evidence of the workshop's delivery and participant engagement.
+
+### Speaker Post-event Evidence
+
+A post-event update was publicly shared by one of the workshop speakers following the session:
+
+**[Post-event Update from a Workshop Speaker](https://x.com/martin_musagara/status/2093994708129190385?s=20)**
+
+This provides an additional public reference to the workshop from a contributor directly involved in its delivery.
+
+### Participant-generated Evidence
+
+Beyond organizer and speaker documentation, participants also independently shared public posts following the workshop.
+
+- **[Participant Post — Ben Huruma](https://x.com/Ben_Huruma/status/2094125430395609182?s=20)**
+- **[Participant Post — H. Matita](https://x.com/HMatita/status/2094090953304760437?s=20)**
+
+These posts provide additional **participant-generated evidence of engagement following the workshop** and complement the formal attendance, learning and on-chain activity records.
 
 ---
 
 ## Evidence & Resources
 
-The following resources provide supporting documentation for the delivery and reported outcomes:
-
 | Evidence | Resource |
 | --- | --- |
 | **Event information & registration** | [Luma Event Page](https://luma.com/srjjsgol) |
+| **Pre-event public communication** | [Event Announcement on X](https://x.com/OlivierMWATSIM1/status/2092635648024805416?s=20) |
 | **Workshop agenda** | [Detailed Workshop Agenda](https://docs.google.com/spreadsheets/d/1c2qqreUfy2mB0Dp0JuwGHeI0zdMERpX3BogDz1M6pRM/edit?ouid=100430803071555881064&usp=sheets_home&ths=true) |
 | **Training material** | [Workshop Presentation Slides](https://www.canva.com/design/DAHSQ4jH7rs/R_QuYicR85YlCvRFka5XxA/edit) |
 | **Attendance evidence** | 18 signatures from 22 listed names — original record retained privately |
+| **On-chain data collection method** | [Workshop On-chain Activity Submission Form](https://docs.google.com/forms/d/e/1FAIpQLSc-5tZbZTIrxSa_AzXgtGXCL-MM-L0EXv9rEvxUm5SfbL4WPg/viewform?usp=header) |
 | **Practical activity evidence** | [On-chain Activity Report Sheet](https://docs.google.com/spreadsheets/d/1zmVLi1UEUFkau1H2do2e-cCkT4Xse7A2QB5NfIIRdn4/edit?gid=2059596548#gid=2059596548) |
 | **Knowledge assessment** | [Kahoot Results Sheet](https://docs.google.com/spreadsheets/d/14gC3mHGUClowUHvHRWxToaMmojom17Gi8H6tkKniuv8/edit?gid=993489200#gid=993489200) |
 | **Mainnet evidence** | 3 independently accessible CardanoScan transactions documented above |
 | **Workshop livestream** | [X Livestream / Recording](https://x.com/OlivierMWATSIM1/status/2093645602655482095?s=20) |
+| **Speaker post-event evidence** | [Post-event Update from a Workshop Speaker](https://x.com/martin_musagara/status/2093994708129190385?s=20) |
+| **Participant-generated evidence** | [Ben Huruma](https://x.com/Ben_Huruma/status/2094125430395609182?s=20) · [H. Matita](https://x.com/HMatita/status/2094090953304760437?s=20) |
 | **Workshop photos** | [Workshop Photo Album](https://photos.app.goo.gl/xP7xkSfrJ8RVM2WN6) |
+| **Community follow-up** | [Goma Cardano Community](https://chat.whatsapp.com/BqgI2xN2EDNI34a06TsNTZ) |
 | **Programme reference** | [Coxygen Global Students & Partners Cardano Onboarding Programme](https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future) |
+
+### Full Workshop Video
+
+The full workshop video is currently **being processed** and will be added to this report as soon as it becomes available.
+
+In the meantime, the **[X Livestream / Recording](https://x.com/OlivierMWATSIM1/status/2093645602655482095?s=20)** remains available as supporting evidence of the workshop delivery.
 
 ---
 
@@ -342,27 +413,30 @@ The following resources provide supporting documentation for the delivery and re
 | **Practical activity submissions** | **14** |
 | **Documented Preprod transaction participants** | **13** |
 | **First practical Cardano experience** | **11** |
+| **First Cardano wallet users** | **12** |
 | **Staking/delegation exercise participants** | **11** |
 | **Mainnet ADA reward recipients** | **3** |
 
 The workshop translated introductory Cardano education into **documented practical activity**.
 
-Participants did not only learn about wallets, transactions and staking conceptually; they were guided through the process of using these features and learning how blockchain activity can be independently inspected.
+Participants did not only learn about wallets, transactions and staking conceptually; they were guided through using these features and learning how blockchain activity can be independently inspected.
 
-The combination of **attendance evidence, participant-submitted activity records, public transaction hashes, Kahoot results, training materials, livestream recording and photographic documentation** provides a traceable evidence base for the reported delivery and outcomes.
+The workshop also established continuity beyond the event itself by welcoming participants into the **Goma Cardano Community**, where they can continue learning, asking questions and accessing further Cardano ecosystem opportunities.
+
+The combination of **attendance evidence, participant-submitted activity records, public transaction hashes, Kahoot results, training materials, livestream evidence, speaker and participant-generated public posts, and photographic documentation** provides a traceable evidence base for the reported delivery and outcomes.
 
 ---
 
 ## Next Steps
 
-Participants were provided with Cardano educational resources to support continued independent learning after the workshop.
-
 Post-workshop follow-up will focus on:
 
-- Maintaining engagement with interested participants.
+- Maintaining engagement with participants through the **Goma Cardano Community**.
 - Encouraging continued practice of the skills introduced during the workshop.
-- Connecting participants with further Cardano educational resources.
-- Encouraging participation in Cardano community and ecosystem opportunities.
+- Sharing additional Cardano educational resources and learning opportunities.
+- Connecting interested participants with future Cardano community activities.
+- Encouraging participants to continue exploring Cardano tools and ecosystem opportunities.
+- Publishing and adding the processed **full workshop video** to the report once available.
 
 ---
 
