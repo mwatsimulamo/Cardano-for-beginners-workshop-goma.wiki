@@ -3,9 +3,6 @@
   <img src="URL_DE_TON_IMAGE" width="900" alt="Cardano for Beginners Workshop — ISDR-GL Goma">
 </p>
 
-<p align="center">
-  <em>Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.</em>
-</p>
 *Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.*
 
 ---
