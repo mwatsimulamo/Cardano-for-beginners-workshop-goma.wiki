@@ -1,5 +1,5 @@
-![Cardano for Beginners Workshop — ISDR-GL Goma](PATH_TO_MAIN_WORKSHOP_IMAGE)
 
+<img width="1335" height="890" alt="image" src="https://github.com/user-attachments/assets/7af15a4f-aaff-4040-804a-015c660258c4" />
 *Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.*
 
 ---
@@ -119,7 +119,7 @@ Participants then moved from theory to guided hands-on activities:
 
 The workshop concluded with an interactive **Kahoot quiz** designed to assess and reinforce participants' understanding of the concepts covered during the session.
 
-![Kahoot Final Leaderboard](PATH_TO_KAHOOT_RESULTS_IMAGE)
+<img width="1271" height="642" alt="image" src="https://github.com/user-attachments/assets/2cb75783-6457-4ff4-8f89-4273d49d3978" />
 
 *Final Kahoot leaderboard following the workshop knowledge assessment.*
 
