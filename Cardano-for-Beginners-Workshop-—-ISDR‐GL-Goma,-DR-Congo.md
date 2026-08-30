@@ -218,13 +218,12 @@ The Goma workshop contributed through several on-chain operations:
 
 - **13 documented Preprod transactions** submitted by participants.
 - Participants practiced **sending and receiving Test ADA**, as well as staking/delegation.
-- **3 Mainnet transactions** were completed to reward the Kahoot winners.
-- Additional transactions included **receipt of workshop funds**, transfer to an exchange for event-related expenses, and Test ADA distribution for practical exercises.
+- **3 Mainnet reward transactions** were completed for selected Kahoot winners.
+- Additional transactions included the **receipt of workshop funds**, transfer of funds to an exchange for event-related expenses, and **small 1 ADA test transactions sent to selected winners to confirm successful receipt before the full rewards were transferred**.
 
-Based on the available evidence, at least **16 transactions are directly documented** (**13 Preprod + 3 Mainnet**), while the overall workshop activity generated additional transactions not included in this confirmed total.
+At least **16 transactions are directly documented** (**13 Preprod + 3 Mainnet**), while additional workshop-related transactions were generated but are not included in this confirmed total.
 
-> **Note:** Only transactions supported by available TX evidence are included in the confirmed total, keeping the workshop's contribution to the programme's **4,500+ transaction target** conservatively reported.
-
+> **Note:** Only transactions supported by available TX evidence are included in the confirmed total.
 ### Cardano Wallet Skills
 
 The programme also aims to help participants master Cardano wallet features.
