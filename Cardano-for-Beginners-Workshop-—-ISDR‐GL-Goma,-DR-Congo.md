@@ -1,6 +1,6 @@
 # Cardano for Beginners Workshop — ISDR-GL Goma, DR Congo
 
-![Cardano for Beginners Workshop — ISDR-GL Goma](<img width="1335" height="890" alt="image" src="https://github.com/user-attachments/assets/a988316b-2334-4233-ad2d-57f0377bc888" />)
+![Cardano for Beginners Workshop — ISDR-GL Goma](https://lh3.googleusercontent.com/pw/AP1GczPlHU1DCygoDp-J8kUT2MPdoiejlVlpaWJ4rmnrJf24a-WZrzshdXOIzdFvf1yrHUMtnilr8WKDrZRmvpFF5Q8K6n1TV2iM2nPzisKMi8CqedvxI6t27Mjn6H7AGbpIZAvO6Wxcit3jvycu79QE9BQ9=w1335-h890-s-no-gm?authuser=0)
 
 *Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.*
 
