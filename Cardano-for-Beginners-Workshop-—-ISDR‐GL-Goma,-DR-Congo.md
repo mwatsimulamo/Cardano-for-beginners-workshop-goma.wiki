@@ -1,5 +1,11 @@
 
-<img width="1335" height="890" alt="image" src="https://github.com/user-attachments/assets/7af15a4f-aaff-4040-804a-015c660258c4" />
+<p align="center">
+  <img src="URL_DE_TON_IMAGE" width="900" alt="Cardano for Beginners Workshop — ISDR-GL Goma">
+</p>
+
+<p align="center">
+  <em>Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.</em>
+</p>
 *Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.*
 
 ---
