@@ -1,89 +1,371 @@
+
+![Cardano for Beginners Workshop — ISDR-GL Goma](PATH_TO_MAIN_WORKSHOP_IMAGE)
+
+*Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.*
+
+---
+
 ## Overview
 
-**Date:** August 29, 2026  
-**Location:** ISDR-GL, Goma, DR Congo  
-**Format:** In-person practical workshop  
-**Audience:** Students and Cardano beginners  
-**Prior experience required:** None  
-**What to bring:** Laptop or smartphone  
-**Event page:** https://luma.com/srjjsgol
+| Event Information | Details |
+| --- | --- |
+| **Event** | Cardano for Beginners Workshop |
+| **Date** | August 29, 2026 |
+| **Location** | ISDR-GL, Goma, DR Congo |
+| **Format** | In-person practical workshop + X livestream |
+| **Audience** | Students and Cardano beginners |
+| **Prior experience required** | None |
+| **Confirmed in-person attendance** | 18 participants |
+| **Event page** | [Luma Registration Page](https://luma.com/srjjsgol) |
 
-The **Cardano for Beginners Workshop — ISDR-GL/Goma** is a practical workshop designed for students and people discovering Cardano, with no prior blockchain knowledge required.
+The **Cardano for Beginners Workshop** was an introductory and hands-on training session held at **ISDR-GL in Goma, DR Congo**, combining foundational blockchain education with practical Cardano experience.
 
-The workshop follows a **learning-by-doing approach**, guiding participants from understanding Cardano fundamentals to their first practical interactions with the Cardano blockchain.
+The workshop followed a progressive approach: participants first explored blockchain and Cardano fundamentals, then moved into practical wallet usage, Testnet transactions, staking/delegation, and independent verification of their activities on-chain.
+
+To extend access beyond the physical venue, the workshop was also **livestreamed on X**, allowing people who could not attend in person to follow the session remotely.
+
+---
 
 ## Objectives
 
-The workshop aims to help participants:
+The workshop aimed to enable participants to:
 
-- Understand the fundamentals of blockchain, Cardano and ADA
-- Create and securely manage a Cardano wallet
-- Understand the difference between Testnet and Mainnet
-- Obtain test ADA and complete a first transaction
-- Verify a transaction using a blockchain explorer
-- Understand Proof of Stake, staking and delegation
-- Discover Cardano Academy and other resources for continued learning
-- Reinforce their learning through an interactive Kahoot quiz
+- Understand the fundamentals of **blockchain technology and Cardano**.
+- Understand what a **Cardano wallet** is, its essential components, and how to use it securely.
+- Complete their **first transactions on the Cardano Testnet**.
+- Understand and practice **staking/delegation on Cardano**.
+- Learn how to **verify transactions and staking activities on-chain using a blockchain explorer**.
 
-## Program Context
+---
 
-This workshop is part of the **Students & Partners Cardano Onboarding** program by **Coxygen Global**, led by **Bernard Sibanda, Cardano Ambassador**.
+## Programme Context
 
-The initiative is being implemented across **Ghana, Burkina Faso, DR Congo, Nigeria and South Africa**, with funding from the **Cardano Impact Pot**.
+The workshop was delivered as part of the **[Coxygen Global Students & Partners Cardano Onboarding Programme](https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future)**, led by Cardano Ambassador **Bernard Sibanda** and sponsored by the **Cardano Foundation through the Ambassadors Impact Pot**.
+
+The wider programme includes activities across **Ghana, Burkina Faso, DR Congo, Nigeria and South Africa**, with a focus on providing participants with practical exposure to Cardano technologies and on-chain experience.
+
+Among the programme's defined objectives are:
+
+- Onboard **150 new participants** to Cardano.
+- Enable participants to complete a combined total of more than **4,500 transactions** on the Cardano blockchain.
+- Help participants master **Cardano wallet features**.
+- Encourage self-discovery and skills development using Cardano technologies.
+- Promote Cardano partnerships, collaboration and networking.
+
+This report documents the Goma workshop's contribution to these broader programme objectives through attendance, practical wallet usage, documented on-chain activities, and learning evidence.
+
+---
+
+## Workshop Agenda & Delivery
+
+The workshop followed a progressive learning approach, moving participants from foundational concepts to practical interaction with Cardano.
+
+### 1. DLT & Blockchain Fundamentals
+
+Participants were introduced to:
+
+- **Distributed Ledger Technologies (DLTs)**.
+- Blockchain fundamentals and how blockchain technology works.
+- Practical blockchain use cases.
+
+### 2. Introduction to Cardano
+
+The session then introduced:
+
+- **Cardano** and its ecosystem.
+- **ADA** and its role within the Cardano network.
+- How Cardano works.
+- Cardano governance.
+- Practical Cardano use cases.
+
+### 3. Staking on Cardano
+
+Participants were introduced to:
+
+- Cardano's **Proof of Stake** model.
+- The concept of staking and delegation.
+- The role of stake pools and delegation within Cardano.
+
+### 4. Understanding Cardano Wallets
+
+Before beginning the practical exercises, participants explored what a Cardano wallet is, how it is used, and the role of its essential components, including:
+
+- Wallet addresses.
+- Recovery/seed phrases.
+- Spending passwords.
+- Transaction Hashes (**TX Hashes**).
+- Stake Keys.
+- Essential wallet security practices.
+
+### 5. Practical On-chain Activities
+
+Participants then moved from theory to guided hands-on activities:
+
+1. Creating and configuring a Cardano wallet.
+2. Obtaining Test ADA.
+3. Sending and receiving Test ADA on Cardano Preprod.
+4. Identifying the transaction hash generated by their activity.
+5. Verifying the transaction using a blockchain explorer.
+6. Practicing staking/delegation.
+7. Identifying their Stake Keys.
+8. Exploring and verifying staking/delegation activity on-chain.
+
+![Participants completing practical Cardano exercises](PATH_TO_PRACTICAL_SESSION_IMAGE)
+
+*Participants completing guided Cardano wallet and on-chain exercises during the workshop.*
+
+### 6. Knowledge Assessment & Continued Learning
+
+The workshop concluded with an interactive **Kahoot quiz** designed to assess and reinforce participants' understanding of the concepts covered during the session.
+
+![Kahoot Final Leaderboard](PATH_TO_KAHOOT_RESULTS_IMAGE)
+
+*Final Kahoot leaderboard following the workshop knowledge assessment.*
+
+The complete assessment results are available in the **[Kahoot Results Sheet](https://docs.google.com/spreadsheets/d/14gC3mHGUClowUHvHRWxToaMmojom17Gi8H6tkKniuv8/edit?gid=993489200#gid=993489200)**.
+
+Cardano educational resources and learning opportunities were also shared to help participants continue learning and exploring the ecosystem after the workshop.
+
+### Workshop Materials
+
+The detailed delivery materials are publicly available for further consultation:
+
+- **[Detailed Workshop Agenda](https://docs.google.com/spreadsheets/d/1c2qqreUfy2mB0Dp0JuwGHeI0zdMERpX3BogDz1M6pRM/edit?ouid=100430803071555881064&usp=sheets_home&ths=true)**
+- **[Workshop Presentation Slides](https://www.canva.com/design/DAHSQ4jH7rs/R_QuYicR85YlCvRFka5XxA/edit)**
+
+---
+
+## Participation & Attendance
+
+The workshop recorded **18 confirmed in-person participants** at ISDR-GL, Goma.
+
+Attendance was documented using an on-site attendance sheet containing **22 listed names, of whom 18 confirmed their attendance by signing the sheet**.
+
+The original attendance sheet contains participants' names, email addresses and signatures. To protect personal information, it is retained as supporting administrative evidence and is **not publicly displayed in this report**.
+
+Of the 18 confirmed participants, **14 submitted their practical on-chain activity records** following the exercises.
+
+This distinction is important:
+
+| Participation Stage | Result |
+| --- | ---: |
+| Names recorded on attendance sheet | 22 |
+| **Confirmed attendance by signature** | **18** |
+| Practical on-chain activity submissions | 14 |
+
+The on-chain results below therefore represent the **14 submitted practical activity records**, rather than the total workshop attendance.
+
+---
 
 ## Practical & On-chain Outcomes
 
 ### Hands-on Methodology
 
-The practical session was designed to familiarize participants with the main tools and environments needed to safely interact with Cardano on-chain.
+The practical component was designed to provide participants with a safe environment in which they could interact directly with Cardano rather than only observe demonstrations.
 
-- **[Lace Wallet](https://www.lace.io/)** — Used for wallet creation and hands-on activities. Lace was selected for its beginner-friendly interface and to provide participants with a practical environment for learning essential Cardano wallet operations, transactions, and staking/delegation.
+#### Lace Wallet
 
-- **Cardano Preprod Testnet** — The practical activities were first conducted on Preprod so participants could interact with Cardano without risking real ADA. This provided a safe environment for learning how transactions and staking/delegation work before interacting with Cardano Mainnet.
+**[Lace Wallet](https://www.lace.io/)** was used for wallet creation and practical activities.
 
-- **[Cardano Testnet Faucet](https://docs.cardano.org/cardano-testnets/tools/faucet/)** — Used to obtain Test ADA for the exercises. Participants could receive and transfer Test ADA and use it for staking/delegation activities. They were also introduced to how Test ADA can be used when experimenting with Cardano applications in a Testnet environment.
+Participants became familiar with wallet addresses, recovery/seed phrases, spending passwords, transactions, TX Hashes, Stake Keys and staking/delegation.
 
-- **[Cexplorer Preprod](https://preprod.cexplorer.io/)** — Used to introduce participants to blockchain exploration and on-chain verification. Participants learned how to inspect their transaction hashes and explore the on-chain information associated with their wallets and staking/delegation activities.
+The objective was not simply to create a wallet, but to help participants understand the wallet as an interface for interacting with Cardano.
 
-### Measured On-chain Results
+#### Cardano Preprod Testnet
 
-Following the practical exercises, participants submitted their activity results and public on-chain evidence.
+The practical activities were primarily conducted on **Cardano Preprod**.
+
+Using a Testnet environment allowed participants to practice transactions and staking/delegation without risking real ADA, while becoming familiar with processes that are relevant when interacting with Cardano.
+
+#### Cardano Testnet Faucet
+
+The **[Cardano Testnet Faucet](https://docs.cardano.org/cardano-testnets/tools/faucet/)** was used to obtain Test ADA for the exercises.
+
+Participants used Test ADA to practice receiving and sending assets and to continue their practical Testnet activities.
+
+#### Blockchain Explorer
+
+**[Cexplorer Preprod](https://preprod.cexplorer.io/)** was used to introduce participants to independent blockchain verification.
+
+Rather than stopping after submitting a transaction, participants learned how to identify a **TX Hash**, search for it on an explorer, and inspect the resulting on-chain information.
+
+Stake Keys were similarly introduced as part of the staking/delegation exercise.
+
+---
+
+### Measured Results
+
+The submitted practical activity records produced the following documented results:
 
 | Indicator | Result |
 | --- | ---: |
-| On-chain activity submissions | 14 |
-| First practical Cardano experience | 11 |
-| First Cardano wallet | 12 |
-| Wallets successfully created/configured | 14 |
-| Participants who obtained Test ADA | 13 |
-| Participants who completed a Cardano Preprod transaction | 13 |
-| Participants who reported verifying their transaction on a blockchain explorer | 11 |
-| Staking/delegation exercises completed | 11 |
-| Participants who completed staking/delegation and reported verifying it on-chain | 8 |
-| Participants who received ADA rewards on Mainnet | 3 |
+| On-chain activity submissions | **14** |
+| First practical Cardano experience | **11** |
+| First Cardano wallet | **12** |
+| Wallets successfully created/configured | **14** |
+| Participants who obtained Test ADA | **13** |
+| Participants who completed a Cardano Preprod transaction | **13** |
+| Participants who reported verifying their transaction on a blockchain explorer | **11** |
+| Participants who completed a staking/delegation exercise | **11** |
+| Participants who completed staking/delegation and reported verifying it on-chain | **8** |
+| Participants who received ADA rewards on Mainnet | **3** |
 
-The complete activity records, including submitted wallet addresses, transaction hashes and Stake Keys, are available in the **[Workshop On-chain Activity Report Sheet](https://docs.google.com/spreadsheets/d/1zmVLi1UEUFkau1H2do2e-cCkT4Xse7A2QB5NfIIRdn4/edit?gid=2059596548#gid=2059596548)**.
+The underlying activity records, including submitted public wallet addresses, transaction hashes and Stake Keys, are available in the **[Workshop On-chain Activity Report Sheet](https://docs.google.com/spreadsheets/d/1zmVLi1UEUFkau1H2do2e-cCkT4Xse7A2QB5NfIIRdn4/edit?gid=2059596548#gid=2059596548)**.
 
-### Contribution to the Funded Programme Targets
+> **Reporting note:** Transaction and staking verification figures are reported according to the activity records submitted by participants. The report therefore distinguishes between activities completed, activities reported as verified, and independently linkable Mainnet evidence.
 
-According to the **[Coxygen Global programme documentation](https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future)**, led by Cardano Ambassador **Bernard Sibanda** and sponsored by the **Cardano Foundation through the Ambassadors Impact Pot**, the programme aims to give participants practical **on-chain Cardano experience** while contributing toward Cardano Vision 2030.
+---
 
-The on-chain activities delivered during the Goma workshop particularly contributed to two of the programme's defined objectives:
+### Mainnet Reward Evidence
 
-#### 1. Enable participants to complete a combined total of more than 4,500 transactions on the Cardano blockchain
+Following the Testnet practical activities and Kahoot assessment, **3 selected participants received ADA rewards on Cardano Mainnet**.
 
-The workshop generated direct Cardano activity rather than limiting the training to theoretical demonstrations. **13 participants each completed at least one transaction on Cardano Preprod**, learning in practice how to receive and send Test ADA.
+This extended the experience of the selected participants from Testnet practice to interaction with real ADA.
 
-The workshop therefore contributed **at least 13 individually documented transactions** toward the programme-wide target of **4,500+ Cardano transactions**. Participants also practiced staking/delegation, extending their on-chain experience beyond basic transfers.
+The three reward transactions can be independently inspected on CardanoScan:
 
-#### 2. Help participants master Cardano Wallet features
+1. **[Mainnet Reward Transaction #1](https://cardanoscan.io/transaction/d617ef59c2996a2998cc227ccbc129cdaa03925991d409c26562d3fa8c13795c)**
+2. **[Mainnet Reward Transaction #2](https://cardanoscan.io/transaction/cc4a54da208915657d6ad6f28fe958363c6778b2e5c41876bf6ccbe99b319437)**
+3. **[Mainnet Reward Transaction #3](https://cardanoscan.io/transaction/d63076968cc93159e64b857a5455c4c4370dee334686ebaf3fc596fac5b85713)**
 
-The workshop went beyond wallet creation. Participants explored essential Cardano wallet components and concepts, including **wallet addresses, recovery/seed phrases, spending passwords, transaction hashes (TX Hashes), and Stake Keys**, with emphasis on their respective roles and basic wallet security practices.
+This provides independently accessible Mainnet evidence alongside the participant-submitted Testnet activity records.
 
-They then applied these concepts through practical activities: **14 participants created or configured a Cardano wallet, 13 obtained Test ADA and completed a transaction, and 11 completed a staking/delegation exercise**.
+---
 
-Participants also learned how to use their **TX Hashes and Stake Keys to inspect and verify their activities on-chain through [Cexplorer Preprod](https://preprod.cexplorer.io/)**.
+## Contribution to Programme Targets
 
-Finally, **3 selected participants received ADA rewards on Cardano Mainnet**, extending their experience from Testnet practice to interaction with real ADA.
+The documented outcomes of the Goma workshop particularly contribute to two objectives defined by the wider **[Coxygen Global Students & Partners Cardano Onboarding Programme](https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future)**.
 
-Overall, these results demonstrate how the workshop translated Cardano education into **practical wallet usage and measurable on-chain activity**, directly contributing to the programme's objectives of building Cardano wallet skills, generating blockchain activity, and providing participants with hands-on Cardano experience toward **Cardano Vision 2030**.
+### 1. Contributing to the Programme's 4,500+ Transaction Target
+
+One of the programme's defined objectives is to enable participants across the wider programme to complete a combined total of more than **4,500 transactions on the Cardano blockchain**.
+
+The Goma workshop contributed practical activity toward this broader target.
+
+**13 participants each completed at least one documented transaction on Cardano Preprod**, producing at least **13 individually documented Preprod transactions** during the workshop exercises.
+
+These transactions were completed as part of the learning process rather than being presented only as trainer demonstrations.
+
+Participants additionally practiced staking/delegation, extending their on-chain experience beyond basic transfers.
+
+> **Scope note:** The 4,500+ figure is a programme-wide target. The figures reported here represent only the documented contribution of the Goma workshop. The 13 transactions reported above were conducted on **Cardano Preprod**.
+
+### 2. Helping Participants Master Cardano Wallet Features
+
+Another programme objective is to help participants master **Cardano wallet features**.
+
+The workshop addressed this objective through both conceptual learning and practical application.
+
+Participants first explored:
+
+- Wallet addresses.
+- Recovery/seed phrases.
+- Spending passwords.
+- Transaction hashes.
+- Stake Keys.
+- Basic wallet security.
+
+They then applied these concepts through wallet creation/configuration, Test ADA acquisition, transactions, staking/delegation and blockchain explorer usage.
+
+The documented results show that:
+
+- **14 participants** successfully created or configured a Cardano wallet.
+- **13 participants** obtained Test ADA and completed a Preprod transaction.
+- **11 participants** completed a staking/delegation exercise.
+- Participants were introduced to independent on-chain verification using TX Hashes and Stake Keys.
+- **3 selected participants** subsequently received ADA rewards on Cardano Mainnet.
+
+The workshop therefore moved beyond wallet creation alone and introduced participants to a broader practical workflow for interacting with Cardano.
+
+---
+
+## Alignment with Cardano Vision 2030
+
+The workshop's approach also aligns with the broader direction described in the **[Cardano 2030 Strategic Framework](https://product.cardano.intersectmbo.org/vision/strategy-2030/)**.
+
+The framework identifies transaction activity and active users among Cardano's broader adoption indicators, while its **Community & Ecosystem Growth** pillar highlights areas including youth engagement, hands-on experience and localized adoption.
+
+At the workshop level, this translated into:
+
+- Introducing new participants to Cardano.
+- Building practical wallet skills.
+- Providing hands-on experience with Cardano tooling.
+- Generating documented Preprod activity.
+- Introducing staking/delegation.
+- Teaching participants how to independently inspect blockchain activity.
+- Creating a pathway from Testnet learning toward continued Cardano participation.
+
+The workshop should therefore be understood as a **local educational contribution to these broader ecosystem adoption goals**, rather than as a direct claim against ecosystem-wide Mainnet KPIs.
+
+---
+
+## Online Access & Event Visibility
+
+Although the workshop was primarily an in-person event, an additional **livestreaming approach on X** was adopted to make the session accessible to people who could not physically attend in Goma.
+
+The livestream ran alongside the physical workshop, extending the reach of the educational content beyond the venue.
+
+**[Watch the Workshop Livestream / Recording on X](https://x.com/OlivierMWATSIM1/status/2093645602655482095?s=20)**
+
+![Cardano for Beginners Workshop livestream on X](PATH_TO_X_LIVESTREAM_SCREENSHOT)
+
+*The workshop was livestreamed on X to extend access beyond the physical venue.*
+
+No online attendance figure is included in this report because the primary participation metric is based on confirmed physical attendance.
+
+---
+
+## Evidence & Resources
+
+The following resources provide supporting documentation for the delivery and reported outcomes:
+
+| Evidence | Resource |
+| --- | --- |
+| **Event information & registration** | [Luma Event Page](https://luma.com/srjjsgol) |
+| **Workshop agenda** | [Detailed Workshop Agenda](https://docs.google.com/spreadsheets/d/1c2qqreUfy2mB0Dp0JuwGHeI0zdMERpX3BogDz1M6pRM/edit?ouid=100430803071555881064&usp=sheets_home&ths=true) |
+| **Training material** | [Workshop Presentation Slides](https://www.canva.com/design/DAHSQ4jH7rs/R_QuYicR85YlCvRFka5XxA/edit) |
+| **Attendance evidence** | 18 signatures from 22 listed names — original record retained privately |
+| **Practical activity evidence** | [On-chain Activity Report Sheet](https://docs.google.com/spreadsheets/d/1zmVLi1UEUFkau1H2do2e-cCkT4Xse7A2QB5NfIIRdn4/edit?gid=2059596548#gid=2059596548) |
+| **Knowledge assessment** | [Kahoot Results Sheet](https://docs.google.com/spreadsheets/d/14gC3mHGUClowUHvHRWxToaMmojom17Gi8H6tkKniuv8/edit?gid=993489200#gid=993489200) |
+| **Mainnet evidence** | 3 independently accessible CardanoScan transactions documented above |
+| **Workshop livestream** | [X Livestream / Recording](https://x.com/OlivierMWATSIM1/status/2093645602655482095?s=20) |
+| **Workshop photos** | [Workshop Photo Album](https://photos.app.goo.gl/xP7xkSfrJ8RVM2WN6) |
+| **Programme reference** | [Coxygen Global Students & Partners Cardano Onboarding Programme](https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future) |
+
+---
+
+## Key Outcomes
+
+| Outcome | Result |
+| --- | ---: |
+| **Confirmed in-person participants** | **18** |
+| **Practical activity submissions** | **14** |
+| **Documented Preprod transaction participants** | **13** |
+| **First practical Cardano experience** | **11** |
+| **Staking/delegation exercise participants** | **11** |
+| **Mainnet ADA reward recipients** | **3** |
+
+The workshop translated introductory Cardano education into **documented practical activity**.
+
+Participants did not only learn about wallets, transactions and staking conceptually; they were guided through the process of using these features and learning how blockchain activity can be independently inspected.
+
+The combination of **attendance evidence, participant-submitted activity records, public transaction hashes, Kahoot results, training materials, livestream recording and photographic documentation** provides a traceable evidence base for the reported delivery and outcomes.
+
+---
+
+## Next Steps
+
+Participants were provided with Cardano educational resources to support continued independent learning after the workshop.
+
+Post-workshop follow-up will focus on:
+
+- Maintaining engagement with interested participants.
+- Encouraging continued practice of the skills introduced during the workshop.
+- Connecting participants with further Cardano educational resources.
+- Encouraging participation in Cardano community and ecosystem opportunities.
+
+---
+
+![Cardano for Beginners Workshop — Group Photo](PATH_TO_GROUP_PHOTO)
+
+*Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.*
