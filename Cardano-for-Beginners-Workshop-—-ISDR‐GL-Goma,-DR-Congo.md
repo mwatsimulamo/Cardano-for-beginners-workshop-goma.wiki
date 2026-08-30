@@ -206,23 +206,30 @@ The transactions can be independently inspected on CardanoScan:
 
 ## Contribution to Programme Targets
 
-The Goma workshop provides a documented local contribution to the objectives of the wider [Coxygen Global Students & Partners Cardano Onboarding Programme](https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future).
+The workshop provides a documented local contribution to the objectives of the wider [Coxygen Global Students & Partners Cardano Onboarding Programme](https://github.com/wimsio/universities/wiki/10-Events-%E2%80%90-5-countries-%E2%80%90-Build-Yourself!-Build-Your-Future).
 
 ### On-chain Experience
 
-The programme aims to enable participants across all programme activities to complete a combined total of more than **4,500 Cardano transactions**.
+### On-chain Activity & Contribution to the Transaction Target
 
-During the Goma workshop, **13 participants completed at least one documented transaction on Cardano Preprod**, providing at least **13 individually documented Preprod transactions**.
+The programme aims to generate more than **4,500 Cardano transactions** across its activities.
 
-Participants also practiced staking/delegation, extending their practical experience beyond basic transfers.
+The Goma workshop contributed through several on-chain operations:
 
-> **Scope note:** The 4,500+ figure is a programme-wide target. The figures reported here represent only the documented contribution of this workshop, and the 13 documented transactions were conducted on **Cardano Preprod**.
+- **13 documented Preprod transactions** submitted by participants.
+- Participants practiced **sending and receiving Test ADA**, as well as staking/delegation.
+- **3 Mainnet transactions** were completed to reward the Kahoot winners.
+- Additional transactions included **receipt of workshop funds**, transfer to an exchange for event-related expenses, and Test ADA distribution for practical exercises.
+
+Based on the available evidence, at least **16 transactions are directly documented** (**13 Preprod + 3 Mainnet**), while the overall workshop activity generated additional transactions not included in this confirmed total.
+
+> **Note:** Only transactions supported by available TX evidence are included in the confirmed total, keeping the workshop's contribution to the programme's **4,500+ transaction target** conservatively reported.
 
 ### Cardano Wallet Skills
 
 The programme also aims to help participants master Cardano wallet features.
 
-The Goma workshop addressed this through wallet creation/configuration, security concepts, Test ADA acquisition, transactions, TX Hashes, staking/delegation, Stake Keys and blockchain explorer usage.
+The workshop addressed this through wallet creation/configuration, security concepts, Test ADA acquisition, transactions, TX Hashes, staking/delegation, Stake Keys and blockchain explorer usage.
 
 The practical records show that **14 participants successfully created or configured a wallet**, while **13 completed a documented Preprod transaction** and **11 completed a staking/delegation exercise**.
 
