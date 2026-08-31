@@ -472,5 +472,3 @@ Participants were introduced to:
 </div>
 
 <p align="center"><em>Cardano for Beginners Workshop — ISDR-GL, Goma, DR Congo — August 29, 2026.</em></p>
-
-<p align="center"><em>Supported by <strong>Bernard Sibanda</strong>, Founder of WIMS Cardano and Coxygen Global, and Cardano Ambassador.</em></p>
