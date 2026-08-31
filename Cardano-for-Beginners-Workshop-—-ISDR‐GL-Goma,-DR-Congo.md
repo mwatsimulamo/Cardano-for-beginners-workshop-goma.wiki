@@ -297,7 +297,7 @@ Participants were introduced to:
 
 1. 🔗 [Mainnet Reward Transaction #1](https://cardanoscan.io/transaction/d617ef59c2996a2998cc227ccbc129cdaa03925991d409c26562d3fa8c13795c)
 2. 🔗 [Mainnet Reward Transaction #2](https://cardanoscan.io/transaction/cc4a54da208915657d6ad6f28fe958363c6778b2e5c41876bf6ccbe99b319437)
-3. 🔗 [Mainnet Reward Transaction #3](https://cardanoscan.io/transaction/d63076968cc93159e64b857a5455c4c4370dee334686ebaf3fc596fac5b85713)
+3. 🔗 [Mainnet Reward Transaction #3](https://cardanoscan.io/transaction/47213ab3ce9f68c77ef0132c1cd03338c7c87aa82cfca7ab352122e0f135cc60)
 
 </div>
 
